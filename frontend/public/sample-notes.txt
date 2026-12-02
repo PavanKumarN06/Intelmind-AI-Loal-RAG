@@ -1,0 +1,7 @@
+IntelliMind AI sample notes
+
+The Capybara Project is a friendly internal knowledge pilot. Its goal is to help teammates find answers in their own documents without sending data to a cloud service.
+
+The project uses a local language model called llama3.2:3b and a local embedding model called nomic-embed-text. Documents are split into small chunks and stored in ChromaDB. When someone asks a question, the most relevant chunks are retrieved and given to the language model as context.
+
+The pilot rules are simple: answers must come from the uploaded documents, every answer should show its source file and page, and the system must say "I could not find that information" instead of guessing.
